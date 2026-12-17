@@ -2,6 +2,9 @@
 """Cat resignation: the 6 a.m. yowl was never in the contract."""
 # Formal memo voice against nap timing is the whole joke, kept polite.
 # Litter supervision makes those employment terms instantly recognisable.
+# Lap-warming was overtime; the cat kept receipts on every knee.
+# Effective this nap is the shortest notice period in HR history.
+# The kitchen counter is where this resignation letter gets discovered.
 import os
 from pathlib import Path
 TEXT = (
